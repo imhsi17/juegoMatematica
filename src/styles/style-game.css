@@ -1,0 +1,191 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Baloo 2", sans-serif;
+}
+
+body{
+    background-color: rgba(21, 123, 240, 255);
+}
+
+.game{
+    display: flex;
+    position: relative;
+    max-width: 70%;
+    flex-flow: row wrap;
+    justify-content: center;
+    margin: auto;
+}
+
+.back_image{
+    position: relative;
+    width: 100%;
+    z-index: -1;
+}
+
+.content-top{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    top: 3%;
+    z-index: 2;
+}
+
+.game .content-top .back{
+    width: 90px;
+    height: auto;
+    position: absolute;
+    transform: scaleX(-1);
+    top: 20%;
+    left: -10%;
+}
+
+.game .content-top a{
+    width: 90px;
+    height: 90px;
+}
+
+h2{
+    color: rgb(218, 103, 10);
+    font-size: 5rem;
+    font-weight: 600;
+    text-shadow:  
+        -2px -2px 0 black,  
+         2px -2px 0 black,  
+        -2px  2px 0 black,  
+         2px  2px 0 black,  
+        -2px  0px 0 black,  
+         2px  0px 0 black,  
+         0px -2px 0 black,  
+         0px  2px 0 black,
+         -2px -2px 0 black,  
+         2px -2px 0 black,  
+        -2px  2px 0 black,  
+         2px  2px 0 black,  
+        -2px  0px 0 black,  
+         2px  0px 0 black,  
+         0px -2px 0 black,  
+         0px  2px 0 black;
+}
+
+.numbers{
+    position: absolute;
+    border-radius: 4em;
+    top: 17%;
+    background-color: beige;
+    border: .5em solid rgb(24, 136, 24);
+}
+
+.number{
+    font-size: 10rem;
+    font-weight: 400;
+    color: rgb(218, 103, 10);
+    text-shadow:  
+        -2px -2px 0 black,  
+         2px -2px 0 black,  
+        -2px  2px 0 black,  
+         2px  2px 0 black,  
+        -2px  0px 0 black,  
+         2px  0px 0 black,  
+         0px -2px 0 black,  
+         0px  2px 0 black;
+    padding: .2em;
+}
+
+.operation{
+    padding: .1em;
+    margin: .4em;
+    font-size: 8rem;
+    color: rgb(169, 26, 212);
+    text-shadow:  
+        -2px -2px 0 black,  
+         2px -2px 0 black,  
+        -2px  2px 0 black,  
+         2px  2px 0 black,  
+        -2px  0px 0 black,  
+         2px  0px 0 black,  
+         0px -2px 0 black,  
+         0px  2px 0 black;
+}
+
+.responses{
+    position: absolute;
+    top: 48%;
+}
+
+.response{
+    font-size: 6rem;
+    font-weight: 400;
+    background-color: rgb(233, 167, 44);
+    color: rgb(255, 255, 255);
+    margin: .2em;
+    padding: .2em;
+    border-radius: .8em;
+    border: .05em solid black;
+    transition: all 0.2s ease-in-out;
+}
+
+.response:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    border: .05em solid rgb(50, 255, 50);
+}
+
+.results{
+    position: absolute;
+    display: flex;
+    top: 75%;
+    background-color: antiquewhite;
+    border: .25em solid black;
+    border-radius: 4.5em;
+    padding: 1em;
+}
+
+.result{
+    width: 40px;
+    height: auto;
+    margin: .1em;
+}
+
+.btn-reload{
+    position: absolute;
+    top: 80%;
+}
+
+.reload{
+    font-weight: bold;
+    font-size: 2rem;
+    color: rgb(255,255,255);
+    text-decoration: none;
+    border-radius: .7em;
+    border: 0.15em solid rgb(255,255,255);
+    background-color: rgb(255, 50, 50);
+    cursor: pointer;
+    padding: .45em;
+    margin-top: 1.9em;
+    transition: transform 0.2s ease-in-out;
+}
+
+.reload:hover{
+    transform: scale(1.1);
+}
+
+.message{
+    font-size: 4rem;
+    font-weight: 300;
+    color: rgb(218, 103, 10);
+    text-shadow:  
+        -2px -2px 0 black,  
+         2px -2px 0 black,  
+        -2px  2px 0 black,  
+         2px  2px 0 black,  
+        -2px  0px 0 black,  
+         2px  0px 0 black,  
+         0px -2px 0 black,  
+         0px  2px 0 black;
+    padding: .2em;
+    margin-top: 1.1em;
+}

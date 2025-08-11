@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Fredoka&display=swap"
+        rel="stylesheet">
+    
+    <title>Sumas</title>
+    <link rel="shortcut icon" href="./src/img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./src/styles/style-game.css">
+</head>
+
+<body>
+    <div class="game">
+
+        <img class="back_image" src="./src/img/game_back_image.png" alt="game_back_image">
+        <div class="content-top">
+            <a href="./index.html">
+                <img class="back" src="./src/img/flecha-curva.png" alt="flecha-curva">
+            </a>
+            <h2>¿CUÁNTO ES?</h2>
+        </div>
+        <div class="numbers">
+            <span id="number1" class="number"></span><span class="operation">+</span><span id="number2" class="number"></span>
+        </div>
+        <div class="responses">
+            <!--<button id="res1" class="response">30</button><button id="res2" class="response">18</button><button id="res3" class="response">18</button>-->
+        </div>
+        <div class="results">
+        </div>
+    </div>
+    <script src="./src/scripts/suma.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Fredoka", sans-serif;
+}
+
+body{
+    background-color: rgba(21, 123, 240, 255);
+}
+
+.presentacion{
+    display: flex;
+    position: relative;
+    max-width: 70%;
+    flex-flow: row wrap;
+    justify-content: center;
+    margin: auto;
+}
+
+.back_image{
+    position: relative;
+    width: 100%;
+    z-index: -1;
+}
+
+.btns{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    top: 55%;
+    z-index: 2;
+}
+
+.btn{
+    font-weight: bold;
+    font-size: 3rem;
+    color: rgb(255,255,255);
+    text-decoration: none;
+    border-radius: 1em;
+    border: 0.15em solid rgb(255,255,255);
+    padding: .45em;
+    margin-bottom: .3em;
+    transition: transform 0.2s ease-in-out;
+}
+
+.btn:hover{
+    transform: scale(1.2);
+}
+
+.suma-resta{
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    background-color: rgb(255, 50, 50);
+}
+
+.mult{
+    background-color: rgb(61, 185, 4);
+}
