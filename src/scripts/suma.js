@@ -17,7 +17,19 @@ function generarEjercicio() {
     document.getElementById('number1').textContent = number1;
     document.getElementById('number2').textContent = number2;
 
-    let opciones = [resultadoCorrecto, resultadoCorrecto + Math.floor(Math.random() * 5) + 1, resultadoCorrecto - Math.floor(Math.random() * 5) - 1];
+    let opciones = [resultadoCorrecto];
+
+    while (opciones.length < 3) {
+        let cambio = Math.floor(Math.random() * 5) + 1;
+        let nuevaOpcion = Math.random() < 0.5
+            ? resultadoCorrecto + cambio
+            : resultadoCorrecto - cambio;
+
+        if (nuevaOpcion >= 0 && nuevaOpcion !== resultadoCorrecto && !opciones.includes(nuevaOpcion)) {
+            opciones.push(nuevaOpcion);
+        }
+    }
+
     opciones = opciones.sort(() => Math.random() - 0.5);
 
     let responses = document.getElementsByClassName('responses')[0];
